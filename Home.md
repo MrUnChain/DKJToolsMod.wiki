@@ -1,1 +1,3 @@
-Welcome to the DKJToolsMod wiki!
+ウッス! DKJToolsModのwikiでっす!
+
+読むときはgoogle翻訳を外しておいてくれよな！
